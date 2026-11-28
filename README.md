@@ -7,12 +7,7 @@ An autonomous, policy-controlled AI agent for handling suitable Level-1 IT helpd
 |---|---|
 | Course | CSS7102 – Mini Project |
 | Problem Statement | PSAIAC_60 – Autonomous AI Agent for IT Helpdesk |
-| Team | CAI_27 |
-| Project Guide | Mr. Parth Naik |
-| Program | B.Tech CSE (AI & ML) |
-| University | Presidency University |
-| Student | Vishnu Prasad Gotur — 20221CAI0154 |
-| Team Member | Shivaraj — 20231CAI0139 |
+
 ---
 # 1. Project Overview
 PHOENIX IT HELPDESK is an autonomous AI-agent prototype designed to handle suitable Level-1 IT helpdesk requests through a controlled execution workflow.
